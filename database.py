@@ -53,6 +53,7 @@ def initialize_database() -> None:
                 logged_at   TEXT    NOT NULL DEFAULT (date('now'))
             );
         """)
+        
 
 
 # ──────────────────────────── USER OPERATIONS ────────────────────────────────
